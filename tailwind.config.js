@@ -36,5 +36,4 @@ export default {
       }
     },
   },
-  plugins: [],
-};
+  plugins: [],;
